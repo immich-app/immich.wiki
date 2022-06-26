@@ -1,3 +1,5 @@
+# Page Under Construction
+
 # Server Setup
 1. Create a folder to contain the Immich docker compose and docker mounts.
 1. Go to the [docker folder in the repo](https://github.com/alextran1502/immich/tree/main/docker) and copy the following files into the folder created above: `docker-compose.yml` and `.env.example (rename to .env)`
