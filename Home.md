@@ -1,6 +1,8 @@
 
 ![feature-panel](https://user-images.githubusercontent.com/27055614/175046243-b885b1c8-c24c-41f0-8ed5-5b8a5adee35d.png)
 
+# !! This Wiki is under construction, most pages aren't yet complete !!
+
 # Installation Instructions
 
 Please choose one of the installation choices below 
