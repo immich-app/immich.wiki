@@ -1,1 +1,0 @@
-# x86 Docker Compose Installation Guide
