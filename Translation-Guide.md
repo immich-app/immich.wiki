@@ -49,6 +49,5 @@ var locales = const [
 ```
 5. Test your translations.
 
-
-
-
+## Translation of Immich web
+TODO
