@@ -1,4 +1,4 @@
-We want to make Immich accessible for as many users as possible. One important step towards this goal is the localization of mobile app and web. We are very thankful for all contributions that provide new translation or update/extend existing ones.
+We want to make Immich accessible to as many users as possible. One important step towards this goal is the localization of mobile app and web. We are very thankful for all contributions that provide new translation or update/extend existing ones.
 
 ## Translations using localizely (no programming skills required)
 We use the tool [localizely](https://localizely.com/) to manage translations. It allows to edit translations in an easy-to-use web-based application.
