@@ -17,3 +17,12 @@ Please choose one of the installation choices below
 1. Nginx
 2. Traefik
 3. Caddy
+
+# Translation
+
+| Supported Language |
+| ------------------ |
+| English |
+| German |
+
+[Contribution Guide](https://github.com/alextran1502/immich/wiki/Translation-Guide)
